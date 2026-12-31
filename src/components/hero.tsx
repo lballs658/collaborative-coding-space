@@ -12,13 +12,13 @@ export function Hero() {
           </span>
 
           <h1 className="mt-5 font-display text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">
-            Dealer-level <span className="text-gradient">automotive electronics</span>, delivered to
-            you.
+            Mobile <span className="text-gradient">ECU programming &amp; cloning</span> in NJ &amp;
+            NYC
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Mobile programming, module cloning, supported tuning, and qualified diagnostics for
-            repair shops, body shops, performance shops, dealers, and qualified private clients.
+            We come to your shop to program, code, clone, and tune vehicle modules. For repair shops,
+            body shops, performance shops, dealers, and private clients with a defined job.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -30,7 +30,7 @@ export function Hero() {
               Call 551-320-1730
             </a>
             <a
-              href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AFault codes or notes:%0ALocation:"
+              href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AModule part number or notes:%0ALocation:"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-accent"
             >
               <MessageSquare className="h-4 w-4 text-primary" />
@@ -46,7 +46,7 @@ export function Hero() {
               <Clock className="h-4 w-4 text-primary" /> 9 AM–7 PM
             </span>
             <span className="inline-flex items-center gap-2">
-              <Cpu className="h-4 w-4 text-primary" /> Support verified by VIN
+              <Cpu className="h-4 w-4 text-primary" /> NASTF-credentialed
             </span>
           </div>
         </div>
@@ -55,7 +55,7 @@ export function Hero() {
           <div className="overflow-hidden rounded-2xl border border-border shadow-card">
             <img
               src={heroImg}
-              alt="Automotive electronics technician using a rugged diagnostic laptop connected to a vehicle in a dark professional workshop"
+              alt="Automotive electronics technician programming a vehicle module from a laptop in a workshop"
               width={1600}
               height={1200}
               className="aspect-[4/3] h-full w-full object-cover"

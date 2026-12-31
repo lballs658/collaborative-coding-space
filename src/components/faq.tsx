@@ -1,24 +1,6 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
-
-const faqs = [
-  {
-    q: "What should I send before booking?",
-    a: "Send the VIN, year/make/model, service needed, module numbers or fault codes when available, and the vehicle location.",
-  },
-  {
-    q: "Do you have a shop I can visit?",
-    a: "No. Auto Lab Solutions is mobile only and does not have a public walk-in location.",
-  },
-  {
-    q: "Are all services available for every brand?",
-    a: "No. Support depends on the vehicle and job. Diagnostics are not offered for Volvo, Subaru, Nissan, or Honda; programming or tuning may be available for some cases.",
-  },
-  {
-    q: "How does travel pricing work?",
-    a: "Travel pricing varies by distance, tolls, parking access, job type, and scheduling route. It is confirmed before dispatch.",
-  },
-];
+import { faqs } from "@/lib/faqs";
 
 export function Faq() {
   const [open, setOpen] = useState<number | null>(null);
@@ -45,9 +27,12 @@ export function Faq() {
                   {isOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
                 </span>
               </button>
-              {isOpen && (
-                <p className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
-              )}
+              <p
+                hidden={!isOpen}
+                className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground"
+              >
+                {f.a}
+              </p>
             </div>
           );
         })}

@@ -11,6 +11,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { SITE_URL, servicePages } from "../lib/service-pages";
 
 const serviceAreas = [
   "Bergen County NJ",
@@ -26,14 +27,17 @@ const serviceAreas = [
 
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "AutomotiveBusiness",
+  "@id": "https://autolabsolutions.net/#business",
   name: "Auto Lab Solutions",
   description:
-    "Mobile automotive electronics service specializing in OEM programming, ECU and TCU cloning, supported tuning, coding, electronic service functions, and qualified diagnostics across Bergen, Hudson, Essex, Passaic, Union, and Morris counties in New Jersey, plus Manhattan, Brooklyn, and Staten Island.",
+    "Mobile ECU programming service for repair shops, body shops, dealers, and performance shops: ECU and TCU cloning, module programming and coding, immobilizer programming, and tuning across North Jersey, Manhattan, Brooklyn, and Staten Island.",
   url: "https://autolabsolutions.net",
-  sameAs: ["https://share.google/7O1X5IVX525oHmMEv"],
+  sameAs: [
+    "https://maps.google.com/maps?cid=2539712538267641070",
+    "https://www.instagram.com/autolabllc",
+  ],
   telephone: "+15513201730",
-  priceRange: "Varies by distance, vehicle, controller, and job type",
   areaServed: serviceAreas,
   openingHoursSpecification: [
     {
@@ -43,42 +47,10 @@ const localBusinessJsonLd = {
       closes: "19:00",
     },
   ],
-  makesOffer: [
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "OEM module programming" } },
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "ECU and TCU cloning" } },
-    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Supported ECU and TCU tuning" } },
-    {
-      "@type": "Offer",
-      itemOffered: { "@type": "Service", name: "Supported key and immobilizer programming" },
-    },
-    {
-      "@type": "Offer",
-      itemOffered: { "@type": "Service", name: "Qualified automotive diagnostics" },
-    },
-  ],
-};
-
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What should I send before booking?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Send the VIN, year/make/model, service needed, module part numbers if available, fault codes or shop notes, and the service location.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Do you have a shop I can visit?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "No. Auto Lab Solutions is mobile only and does not have a public walk-in location.",
-      },
-    },
-  ],
+  makesOffer: servicePages.map((p) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name: p.name, url: `${SITE_URL}/services/${p.slug}` },
+  })),
 };
 
 function NotFoundComponent() {
@@ -146,21 +118,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Auto Lab Solutions | Mobile ECU Programming, Cloning, Tuning & Diagnostics" },
+      { title: "Mobile ECU Programming & Cloning NJ & NYC | Auto Lab Solutions" },
       {
         name: "description",
         content:
-          "Mobile automotive electronics for OEM programming, ECU/TCU cloning, supported tuning, coding, and qualified diagnostics across Bergen, Hudson, Essex, Passaic, Union, and Morris counties, plus Manhattan, Brooklyn, and Staten Island.",
+          "Mobile ECU programming, ECU/TCU cloning, module coding, immobilizer work and tuning across North Jersey and NYC. We come to your shop. Text the VIN.",
       },
       { name: "author", content: "Auto Lab Solutions" },
       {
         property: "og:title",
-        content: "Auto Lab Solutions | Mobile ECU Programming, Cloning & Diagnostics",
+        content: "Mobile ECU Programming & Cloning NJ & NYC | Auto Lab Solutions",
       },
       {
         property: "og:description",
         content:
-          "Mobile programming, cloning, tuning, coding, and qualified diagnostics for repair shops, body shops, dealers, performance shops, and approved private clients across Bergen, Hudson, Essex, Passaic, Union, and Morris counties, plus Manhattan, Brooklyn, and Staten Island.",
+          "Mobile ECU programming, ECU/TCU cloning, module coding, immobilizer work and tuning across North Jersey and NYC. We come to your shop. Text the VIN.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -197,10 +169,6 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
       </head>
       <body>

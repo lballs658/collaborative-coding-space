@@ -12,7 +12,7 @@ export function MobileCta() {
           Call
         </a>
         <a
-          href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AFault codes or notes:%0ALocation:"
+          href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AModule part number or notes:%0ALocation:"
           className="inline-flex items-center justify-center gap-2 rounded-full gradient-accent px-4 py-3 text-sm font-semibold text-primary-foreground"
         >
           <MessageSquare className="h-4 w-4" />

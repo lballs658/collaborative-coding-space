@@ -84,7 +84,7 @@ export function Coverage() {
           </ul>
           <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
             Not a general mobile mechanic. Scope is limited to supported automotive electronics,
-            software, modules, keys, and qualified diagnostics.
+            software, modules, and immobilizer programming.
           </p>
         </div>
       </div>

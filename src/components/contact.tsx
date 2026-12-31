@@ -68,7 +68,7 @@ export function Contact() {
               </span>
             </a>
             <a
-              href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AFault codes or notes:%0ALocation:"
+              href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AModule part number or notes:%0ALocation:"
               className="flex items-center gap-3 rounded-xl border border-border bg-card px-5 py-4 transition-colors hover:border-primary/50"
             >
               <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary/10 text-primary">
@@ -191,12 +191,12 @@ export function Contact() {
             />
             <label className="block sm:col-span-2">
               <span className="mb-1.5 block text-sm font-medium text-foreground/90">
-                Fault codes, notes, or module part numbers
+                Module part numbers or notes
               </span>
               <textarea
                 name="notes"
                 rows={3}
-                placeholder="Add codes, symptoms, module numbers, or shop notes"
+                placeholder="Module part numbers, new or used, or shop notes"
                 className="w-full rounded-lg border border-input bg-surface px-3.5 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/40"
               />
             </label>

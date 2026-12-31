@@ -2,11 +2,11 @@ import { Phone, Menu, X } from "lucide-react";
 import { useState } from "react";
 
 const links = [
-  { label: "Services", href: "#services" },
-  { label: "Tools", href: "#tools" },
-  { label: "Coverage", href: "#coverage" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Services", href: "/#services" },
+  { label: "Tools", href: "/#tools" },
+  { label: "Coverage", href: "/#coverage" },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export function SiteHeader() {
@@ -14,7 +14,7 @@ export function SiteHeader() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <a href="#top" className="flex items-center gap-2.5">
+        <a href="/" className="flex items-center gap-2.5">
           <span className="grid h-9 w-9 place-items-center rounded-lg gradient-accent font-display text-sm font-bold text-primary-foreground shadow-glow">
             AL
           </span>

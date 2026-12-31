@@ -25,16 +25,22 @@ const cards = [
     icon: Compass,
     title: "Asian OEM Platforms",
     items: [
-      "Toyota / Lexus — Techstream and ISTA",
+      "Toyota / Lexus — Techstream",
       "Honda / Acura — HDS",
       "Nissan / Infiniti — CONSULT",
-      "Mazda — IDS and MADRS",
+      "Mazda — IDS and MDARS",
     ],
   },
   {
     icon: Wrench,
-    title: "Primary Tuning Platforms",
-    items: ["Alientech — KESS3", "AutoTuner", "MAGICMOTORSPORT — FLEX"],
+    title: "Tuning & Module Platforms",
+    items: [
+      "AutoTuner, FLEX and KESS3 — master tools",
+      "HP Tuners, BitBox and PCMflash",
+      "Abrites AVDI",
+      "Autel IM608 and OBDSTAR",
+      "CarDAQ-Plus 3",
+    ],
     footer:
       "Additional specialized platforms may be used when a primary system does not support the vehicle or controller.",
   },
