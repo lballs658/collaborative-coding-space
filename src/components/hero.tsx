@@ -12,8 +12,8 @@ export function Hero() {
           </span>
 
           <h1 className="mt-5 font-display text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">
-            Mobile <span className="text-gradient">ECU programming &amp; cloning</span> in NJ &amp;
-            NYC
+            Mobile <span className="text-gradient">module programming &amp; ECU tuning</span> in NJ
+            &amp; NYC
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">

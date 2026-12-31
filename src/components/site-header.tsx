@@ -1,5 +1,6 @@
 import { Phone, Menu, X } from "lucide-react";
 import { useState } from "react";
+import { BrandMark, BrandName } from "@/components/brand";
 
 const links = [
   { label: "Services", href: "/#services" },
@@ -15,12 +16,8 @@ export function SiteHeader() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
         <a href="/" className="flex items-center gap-2.5">
-          <span className="grid h-9 w-9 place-items-center rounded-lg gradient-accent font-display text-sm font-bold text-primary-foreground shadow-glow">
-            AL
-          </span>
-          <span className="font-display text-base font-semibold tracking-tight">
-            Auto Lab Solutions
-          </span>
+          <BrandMark className="h-10 w-12 shrink-0" />
+          <BrandName className="text-lg" />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">

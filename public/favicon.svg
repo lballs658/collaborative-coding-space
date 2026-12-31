@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0087fd"/>
-      <stop offset="100%" stop-color="#0055b8"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" ry="14" fill="url(#g)"/>
-  <text x="32" y="43" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',system-ui,sans-serif" font-weight="700" font-size="30" fill="#ffffff" letter-spacing="-1">AL</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="281 140 700 700">
+  <rect x="281" y="140" width="700" height="700" rx="150" fill="#05080f"/>
+      <path fill="#0087fd" d="M588 247h86l181 343h-50q-2-23-30-23h-30L630 349l-86 159h147l19 38H428z M383 647h72l8 25-34 62h-93z M792 663h95l39 71h-96z" />
+      <path fill="none" stroke="#ffffff" stroke-width="12" stroke-linejoin="round" d="M480 576H773Q799 576 794 604L776 666Q771 684 752 684H672L667 692H587L582 684H498Q481 684 476 666L458 604Q454 576 480 576Z" />
+      <path fill="#ffffff" d="M498 600h30v16h-30zM543 600h30v16h-30zM588 600h30v16h-30zM633 600h30v16h-30zM678 600h30v16h-30zM723 600h30v16h-30zM498 641h30v16h-30zM543 641h30v16h-30zM588 641h30v16h-30zM633 641h30v16h-30zM678 641h30v16h-30zM723 641h30v16h-30z" />
 </svg>

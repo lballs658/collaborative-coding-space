@@ -1,4 +1,5 @@
 import { Instagram, MapPin } from "lucide-react";
+import { BrandMark, BrandName } from "@/components/brand";
 
 const GOOGLE_MAPS_URL =
   "https://share.google/pd4jBGMBYCfQGCLKN";
@@ -8,10 +9,8 @@ export function SiteFooter() {
     <footer className="border-t border-border bg-background">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 sm:flex-row">
         <div className="flex items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center rounded-lg gradient-accent font-display text-xs font-bold text-primary-foreground">
-            AL
-          </span>
-          <span className="font-display text-sm font-semibold">Auto Lab Solutions</span>
+          <BrandMark className="h-8 w-10 shrink-0" />
+          <BrandName className="text-base" />
         </div>
         <p className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 text-center text-xs text-muted-foreground">
           <span>Mobile automotive electronics · NJ &amp; NYC ·</span>

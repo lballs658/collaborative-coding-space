@@ -122,7 +122,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Mobile ECU Programming & Cloning NJ & NYC | Auto Lab Solutions" },
+      { title: "Mobile ECU Programming & Tuning NJ & NYC | Auto Lab Solutions" },
       {
         name: "description",
         content:
@@ -131,7 +131,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "Auto Lab Solutions" },
       {
         property: "og:title",
-        content: "Mobile ECU Programming & Cloning NJ & NYC | Auto Lab Solutions",
+        content: "Mobile ECU Programming & Tuning NJ & NYC | Auto Lab Solutions",
       },
       {
         property: "og:description",
