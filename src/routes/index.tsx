@@ -10,7 +10,7 @@ import { Faq } from "@/components/faq";
 import { Contact } from "@/components/contact";
 import { SiteFooter } from "@/components/site-footer";
 import { faqs } from "@/lib/faqs";
-import { SITE_URL } from "@/lib/service-pages";
+import { SITE_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({

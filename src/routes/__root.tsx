@@ -11,7 +11,6 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { SITE_URL, servicePages } from "../lib/service-pages";
 
 const serviceAreas = [
   "Bergen County NJ",
@@ -47,10 +46,15 @@ const localBusinessJsonLd = {
       closes: "19:00",
     },
   ],
-  makesOffer: servicePages.map((p) => ({
-    "@type": "Offer",
-    itemOffered: { "@type": "Service", name: p.name, url: `${SITE_URL}/services/${p.slug}` },
-  })),
+  makesOffer: [
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "OEM module programming" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "ECU and TCU cloning" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Supported ECU and TCU tuning" } },
+    {
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: "Supported key and immobilizer programming" },
+    },
+  ],
 };
 
 function NotFoundComponent() {
