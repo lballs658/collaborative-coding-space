@@ -35,7 +35,7 @@ export function Hero() {
             </a>
           </div>
           <p className="mt-6 text-base text-white/80">
-            Monday to Saturday, 9 AM to 7 PM. Mobile service only. NASTF-credentialed.
+            Monday to Saturday, 9 AM to 7 PM. Mobile service only.
           </p>
         </div>
 

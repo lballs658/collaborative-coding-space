@@ -20,6 +20,10 @@ export const faqs = [
     a: "On many vehicles, yes. Some modules lock to their first car, so send the VIN and part number before you buy one.",
   },
   {
+    q: "Are you credentialed for immobilizer work?",
+    a: "Yes. We are NASTF-credentialed for vehicle security work.",
+  },
+  {
     q: "How does travel pricing work?",
     a: "Travel pricing varies by distance, tolls, parking access, job type, and scheduling route. It is confirmed before dispatch.",
   },
