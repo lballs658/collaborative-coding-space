@@ -11,8 +11,8 @@ export function BrandMark({ className = "" }: { className?: string }) {
 export function BrandName({ className = "" }: { className?: string }) {
   return (
     <span className={`font-display tracking-tight ${className}`}>
-      <span className="font-bold text-primary">Auto Lab</span>{" "}
-      <span className="font-medium text-foreground">Solutions</span>
+      <span className="font-bold text-brand">Auto Lab</span>{" "}
+      <span className="font-medium">Solutions</span>
     </span>
   );
 }

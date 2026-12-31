@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Phone, MessageSquare, Mail, Instagram, Clock, Send, CheckCircle2, AlertCircle } from "lucide-react";
 
 function encode(data: Record<string, string>) {
   return new URLSearchParams(data).toString();
@@ -43,54 +42,44 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="border-t border-border bg-surface/40">
-      <div className="mx-auto grid max-w-6xl gap-9 px-5 py-16 sm:py-20 lg:grid-cols-[0.8fr_1.2fr]">
+    <section id="contact" className="border-t border-border">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:py-20 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Contact</p>
-          <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">
+          <h2 className="text-3xl font-bold">
             Send the VIN and service request.
           </h2>
-          <p className="mt-4 max-w-md text-muted-foreground">
+          <p className="mt-3 max-w-md text-base leading-relaxed text-muted-foreground">
             Include the vehicle, job, notes, and location. Texting is the fastest option.
           </p>
 
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+          <div className="mt-6 divide-y divide-border border-y border-border">
             <a
               href="tel:+15513201730"
-              className="flex items-center gap-3 rounded-xl border border-border bg-card px-5 py-4 transition-colors hover:border-primary/50"
+              className="block py-3.5 hover:text-primary"
             >
-              <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary/10 text-primary">
-                <Phone className="h-5 w-5" />
-              </span>
               <span>
                 <span className="block text-sm text-muted-foreground">Call</span>
-                <span className="font-display text-lg font-semibold">551-320-1730</span>
+                <span className="text-lg font-semibold">551-320-1730</span>
               </span>
             </a>
             <a
               href="sms:+15513201730?&body=VIN:%0AYear/make/model:%0AService needed:%0AModule part number or notes:%0ALocation:"
-              className="flex items-center gap-3 rounded-xl border border-border bg-card px-5 py-4 transition-colors hover:border-primary/50"
+              className="block py-3.5 hover:text-primary"
             >
-              <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary/10 text-primary">
-                <MessageSquare className="h-5 w-5" />
-              </span>
               <span>
                 <span className="block text-sm text-muted-foreground">Text</span>
-                <span className="font-display text-lg font-semibold">
+                <span className="text-lg font-semibold">
                   VIN &amp; service request
                 </span>
               </span>
             </a>
             <a
               href="mailto:info@autolabsolutions.net"
-              className="flex items-center gap-3 rounded-xl border border-border bg-card px-5 py-4 transition-colors hover:border-primary/50"
+              className="block py-3.5 hover:text-primary"
             >
-              <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary/10 text-primary">
-                <Mail className="h-5 w-5" />
-              </span>
               <span className="min-w-0">
                 <span className="block text-sm text-muted-foreground">Email</span>
-                <span className="block truncate font-display text-base font-semibold sm:text-lg">
+                <span className="block break-words text-lg font-semibold">
                   info@autolabsolutions.net
                 </span>
               </span>
@@ -99,26 +88,20 @@ export function Contact() {
               href="https://instagram.com/autolabllc"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 rounded-xl border border-border bg-card px-5 py-4 transition-colors hover:border-primary/50"
+              className="block py-3.5 hover:text-primary"
             >
-              <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary/10 text-primary">
-                <Instagram className="h-5 w-5" />
-              </span>
               <span className="min-w-0">
                 <span className="block text-sm text-muted-foreground">Instagram</span>
-                <span className="block truncate font-display text-base font-semibold sm:text-lg">
+                <span className="block break-words text-lg font-semibold">
                   @autolabllc
                 </span>
-                <span className="block text-xs text-muted-foreground">See recent work</span>
+                <span className="block text-sm text-muted-foreground">See recent work</span>
               </span>
             </a>
-            <div className="flex items-center gap-3 rounded-xl border border-border bg-card px-5 py-4 sm:col-span-2 lg:col-span-1">
-              <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary/10 text-primary">
-                <Clock className="h-5 w-5" />
-              </span>
+            <div className="py-3.5">
               <span>
                 <span className="block text-sm text-muted-foreground">Hours</span>
-                <span className="font-display text-lg font-semibold">Mon – Sat · 9:00 AM – 7:00 PM</span>
+                <span className="text-lg font-semibold">Mon – Sat · 9:00 AM – 7:00 PM</span>
               </span>
             </div>
           </div>
@@ -133,7 +116,7 @@ export function Contact() {
           data-netlify="true"
           netlify-honeypot="bot-field"
           onSubmit={handleSubmit}
-          className="rounded-2xl border border-border bg-card p-5 shadow-card sm:p-7"
+          className="rounded-md border border-border bg-surface p-5 sm:p-8"
         >
           <input type="hidden" name="form-name" value="callback-request" />
           <p className="hidden">
@@ -142,21 +125,19 @@ export function Contact() {
             </label>
           </p>
 
-          <h3 className="font-display text-xl font-semibold">Request a callback</h3>
-          <p className="mt-1 text-sm text-muted-foreground">
+          <h3 className="text-xl font-semibold">Request a callback</h3>
+          <p className="mt-1 text-base text-muted-foreground">
             This form is for qualified jobs. Texting is still the fastest option.
           </p>
 
           {status === "sent" && (
-            <div className="mt-5 flex items-start gap-3 rounded-lg border border-primary/40 bg-primary/10 p-4 text-sm text-foreground">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+            <div className="mt-5 rounded-md border border-primary bg-surface p-4 text-base text-foreground">
               Request received. For urgent jobs, call or text the VIN directly.
             </div>
           )}
 
           {status === "error" && (
-            <div className="mt-5 flex items-start gap-3 rounded-lg border border-primary/40 bg-primary/10 p-4 text-sm text-foreground">
-              <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+            <div className="mt-5 rounded-md border border-primary bg-surface p-4 text-base text-foreground">
               The form did not submit. Call or text 551-320-1730 with the VIN and service request.
             </div>
           )}
@@ -190,14 +171,14 @@ export function Contact() {
               className="sm:col-span-2"
             />
             <label className="block sm:col-span-2">
-              <span className="mb-1.5 block text-sm font-medium text-foreground/90">
+              <span className="mb-1.5 block text-sm font-medium text-foreground">
                 Module part numbers or notes
               </span>
               <textarea
                 name="notes"
                 rows={3}
                 placeholder="Module part numbers, new or used, or shop notes"
-                className="w-full rounded-lg border border-input bg-surface px-3.5 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/40"
+                className="w-full rounded-md border border-input bg-white px-3.5 py-3 text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/40"
               />
             </label>
           </div>
@@ -205,12 +186,11 @@ export function Contact() {
           <button
             type="submit"
             disabled={status === "sending"}
-            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full gradient-accent px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow transition-transform hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-70"
+            className="mt-6 w-full rounded-md bg-primary px-6 py-3.5 text-base font-semibold text-white hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-70"
           >
-            <Send className="h-4 w-4" />
             {status === "sending" ? "Sending…" : "Request callback"}
           </button>
-          <p className="mt-3 text-center text-xs text-muted-foreground">
+          <p className="mt-3 text-center text-sm text-muted-foreground">
             VIN is optional on the form, but required before a final quote or dispatch.
           </p>
         </form>
@@ -236,13 +216,13 @@ function Field({
 }) {
   return (
     <label className={`block ${className}`}>
-      <span className="mb-1.5 block text-sm font-medium text-foreground/90">{label}</span>
+      <span className="mb-1.5 block text-sm font-medium text-foreground">{label}</span>
       <input
         name={name}
         type={type}
         placeholder={placeholder}
         required={required}
-        className="w-full rounded-lg border border-input bg-surface px-3.5 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/40"
+        className="w-full rounded-md border border-input bg-white px-3.5 py-3 text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/40"
       />
     </label>
   );
