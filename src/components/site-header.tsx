@@ -15,9 +15,9 @@ export function SiteHeader() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <a href="/" className="flex items-center gap-2.5">
-          <BrandMark className="h-10 w-12 shrink-0" />
-          <BrandName className="text-lg" />
+        <a href="/" className="flex items-center gap-2 sm:gap-2.5">
+          <BrandMark className="h-8 w-10 shrink-0 sm:h-10 sm:w-12" />
+          <BrandName className="whitespace-nowrap text-[15px] sm:text-lg" />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">
