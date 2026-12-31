@@ -16,7 +16,6 @@ const groups = [
       ["Volkswagen / Audi", "ODIS"],
       ["Porsche", "PT4G"],
       ["Jaguar / Land Rover", "SDD"],
-      ["Volvo", "VIDA"],
       ["Toyota / Lexus", "Techstream"],
       ["Honda / Acura", "HDS"],
       ["Nissan / Infiniti", "CONSULT"],
