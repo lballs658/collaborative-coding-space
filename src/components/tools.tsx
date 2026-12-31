@@ -1,11 +1,9 @@
 const groups = [
   {
-    title: "Tuning and module tools",
+    title: "Tuning tools",
     rows: [
       ["Master tools", "AutoTuner, MAGICMOTORSPORT FLEX, Alientech KESS3"],
       ["Also used", "HP Tuners, BitBox, PCMflash"],
-      ["Modules and immobilizer", "Abrites AVDI, Autel IM608, OBDSTAR"],
-      ["Vehicle interface", "CarDAQ-Plus 3"],
     ],
   },
   {
