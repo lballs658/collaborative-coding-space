@@ -25,18 +25,7 @@ export function Services() {
   return (
     <section id="services" className="mx-auto max-w-6xl px-5 py-14 sm:py-20">
       <div className="grid gap-8 lg:grid-cols-[0.8fr_1.6fr] lg:gap-16">
-        <div>
-          <h2 className="text-3xl font-bold">Services</h2>
-          <p className="mt-3 text-lg font-medium">Computer-side work for most brands.</p>
-          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-            Support depends on the vehicle, module, software access, and job condition. Send the VIN
-            and request first so availability and pricing can be confirmed before dispatch.
-          </p>
-          <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-            <strong className="text-foreground">Volvo, Subaru, Nissan, and Honda:</strong>{" "}
-            programming or tuning may be available for some cases.
-          </p>
-        </div>
+        <h2 className="text-3xl font-bold">Services</h2>
         <div className="divide-y divide-border border-y border-border">
           {services.map((s) => (
             <div key={s.title} className="py-5">
