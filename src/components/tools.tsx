@@ -14,7 +14,7 @@ const groups = [
       ["FCA / Stellantis", "wiTECH 2.0, CDA 6"],
       ["BMW / MINI", "ISTA, INPA, E-Sys, WinKFP"],
       ["Volkswagen / Audi", "ODIS"],
-      ["Porsche", "PIWIS 4 (PT4G)"],
+      ["Porsche", "Porsche Virtual Tester (VT4G)"],
       ["Jaguar / Land Rover", "TOPIx Cloud, SDD"],
       ["Toyota / Lexus", "GTS+, Techstream"],
       ["Honda / Acura", "i-HDS"],
