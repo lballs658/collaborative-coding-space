@@ -9,8 +9,28 @@ import { MobileCta } from "@/components/mobile-cta";
 import { Faq } from "@/components/faq";
 import { Contact } from "@/components/contact";
 import { SiteFooter } from "@/components/site-footer";
+import { faqs } from "@/lib/faqs";
+import { SITE_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [{ property: "og:url", content: `${SITE_URL}/` }],
+    links: [{ rel: "canonical", href: `${SITE_URL}/` }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }),
+      },
+    ],
+  }),
   component: Index,
 });
 
